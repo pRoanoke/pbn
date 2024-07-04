@@ -1,0 +1,53 @@
+{
+  "expo": {
+    "name": "pbnify",
+    "slug": "pbnify",
+    "version": "1.0.0",
+    "jsEngine": "jsc",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "jsEngine": "jsc",
+      "supportsTablet": true,
+      "bundleIdentifier": "com.anonymous.pbnify"
+    },
+    "android": {
+      "jsEngine": "jsc",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#ffffff"
+      },
+      "permissions": [
+        "android.permission.RECORD_AUDIO"
+      ],
+      "package": "com.anonymous.pbnify"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "The app accesses your photos to let you convert them to \"Paint by numbers\" images.",
+          "cameraPermission": "The app accesses your camera to convert photos taken to \"Paint by numbers\" images."
+        }
+      ],
+      "react-native-v8"
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "e827553b-c3ee-4fbd-8a6d-50e2a425978c"
+      }
+    }
+  }
+}
